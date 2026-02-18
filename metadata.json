@@ -1,0 +1,5 @@
+{
+  "name": "RecruitReply AI",
+  "description": "An intelligent agent that analyzes job rejection emails and automatically drafts culturally appropriate feedback requests using Gemini 3.",
+  "requestFramePermissions": []
+}
